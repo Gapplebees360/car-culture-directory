@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-11-30",
-  "imported": 388,
+  "imported": 385,
   "states_with_events": 33,
   "coverage": {
     "AK": 1,
@@ -11,7 +11,7 @@
     "CO": 11,
     "CT": 4,
     "DE": 0,
-    "FL": 107,
+    "FL": 106,
     "GA": 7,
     "HI": 0,
     "IA": 0,
@@ -20,12 +20,12 @@
     "IN": 2,
     "KS": 2,
     "KY": 0,
-    "LA": 2,
+    "LA": 1,
     "MA": 2,
     "MD": 0,
     "ME": 0,
     "MI": 2,
-    "MN": 10,
+    "MN": 9,
     "MO": 1,
     "MS": 0,
     "MT": 1,
@@ -55,8 +55,8 @@
     "WY": 0
   },
   "sources": {
-    "SCCA": 150,
     "Events With Cars": 207,
+    "SCCA": 147,
     "Griot's Garage": 22,
     "FCP Euro": 1,
     "Facebook": 2,
