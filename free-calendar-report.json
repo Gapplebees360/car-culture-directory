@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "service_cost_usd": 0,
   "sources": [
     {
       "source": "Events With Cars",
       "status": "success",
-      "fetched": 240,
-      "accepted": 210,
+      "fetched": 239,
+      "accepted": 209,
       "cars_and_coffee": 110,
       "distinct_coffee_series": 15,
-      "with_artwork": 204,
+      "with_artwork": 203,
       "skipped": [
         {
           "id": 10002932,
