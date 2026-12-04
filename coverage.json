@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-04",
-  "imported": 413,
+  "imported": 414,
   "states_with_events": 33,
   "coverage": {
     "AK": 1,
@@ -49,7 +49,7 @@
     "UT": 0,
     "VA": 3,
     "VT": 0,
-    "WA": 32,
+    "WA": 33,
     "WI": 7,
     "WV": 7,
     "WY": 0
@@ -57,7 +57,7 @@
   "sources": {
     "SCCA": 164,
     "Events With Cars": 209,
-    "Griot's Garage": 31,
+    "Griot's Garage": 32,
     "FCP Euro": 1,
     "Facebook": 2,
     "Speedway Motors Nebraska": 6
