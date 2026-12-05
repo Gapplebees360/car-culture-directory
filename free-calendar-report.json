@@ -5,11 +5,11 @@
     {
       "source": "Events With Cars",
       "status": "success",
-      "fetched": 239,
-      "accepted": 209,
+      "fetched": 240,
+      "accepted": 210,
       "cars_and_coffee": 110,
       "distinct_coffee_series": 15,
-      "with_artwork": 203,
+      "with_artwork": 204,
       "skipped": [
         {
           "id": 10002932,
