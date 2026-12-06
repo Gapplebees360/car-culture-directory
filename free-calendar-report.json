@@ -5,16 +5,12 @@
     {
       "source": "Events With Cars",
       "status": "success",
-      "fetched": 240,
-      "accepted": 210,
-      "cars_and_coffee": 110,
+      "fetched": 236,
+      "accepted": 207,
+      "cars_and_coffee": 109,
       "distinct_coffee_series": 15,
-      "with_artwork": 204,
+      "with_artwork": 201,
       "skipped": [
-        {
-          "id": 10002932,
-          "reason": "No structured venue"
-        },
         {
           "id": 10002933,
           "reason": "No structured venue"
