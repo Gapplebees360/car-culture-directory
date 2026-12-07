@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-07",
-  "imported": 395,
+  "imported": 396,
   "states_with_events": 30,
   "coverage": {
     "AK": 0,
@@ -49,14 +49,14 @@
     "UT": 0,
     "VA": 3,
     "VT": 0,
-    "WA": 32,
+    "WA": 33,
     "WI": 7,
     "WV": 7,
     "WY": 0
   },
   "sources": {
     "Events With Cars": 206,
-    "Griot's Garage": 31,
+    "Griot's Garage": 32,
     "SCCA": 149,
     "FCP Euro": 1,
     "Facebook": 2,
@@ -68,8 +68,8 @@
   "business_calendar_report": "business-calendar-report.json",
   "business_sources": "business-sources.json",
   "business_watch_report": "business-watch-report.json",
-  "cars_and_coffee_occurrences": 126,
-  "distinct_cars_and_coffee_series": 28,
+  "cars_and_coffee_occurrences": 127,
+  "distinct_cars_and_coffee_series": 29,
   "with_source_artwork": 201,
   "note": "Searches target all 50 states; listings require an explicit source date and US location. Empty states indicate no accepted listings, not proof that no events exist."
 }
