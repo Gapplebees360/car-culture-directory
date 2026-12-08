@@ -3975,6 +3975,21 @@
     "image_source": "https://eventswithcars.com/event/bullhead-city-pre-car-show-cruise-in-coffee-meet/2027-04-24/"
   },
   {
+    "title": "Northwest C10's Truck Takeover",
+    "date": "2027-04-24",
+    "end_date": "2027-04-24",
+    "city": "Tacoma",
+    "state": "WA",
+    "venue": "Griot's Garage",
+    "category": "Car Show",
+    "time": "9:00 a.m. - 1:00 p.m.",
+    "source": "Griot's Garage",
+    "source_id": "77b7f287bd658f22be833351",
+    "url": "https://www.griotsgarage.com/events/",
+    "verified_at": "2026-12-08",
+    "description": "Listed on the official business calendar. Check organizer details, admission, and schedule changes before attending."
+  },
+  {
     "title": "San Francisco Majors & Restricted Regionals Road Race 3 & 4",
     "date": "2027-04-24",
     "end_date": "2027-04-25",
@@ -4414,21 +4429,6 @@
     "source_id": "10004480:2027-05-09",
     "verified_at": "2026-12-06",
     "description": "Listed by Events With Cars. Check the original listing for current details, admission, and schedule changes."
-  },
-  {
-    "title": "Car Show: Nissan Family Affair 3.0",
-    "date": "2027-05-09",
-    "end_date": "2027-05-09",
-    "city": "Tacoma",
-    "state": "WA",
-    "venue": "Griot's Garage",
-    "category": "Car Show",
-    "time": "10:00 a.m. - 2:00 p.m.",
-    "source": "Griot's Garage",
-    "source_id": "7bd6cf4e63e04817b5b969e8",
-    "url": "https://www.griotsgarage.com/events/",
-    "verified_at": "2026-12-08",
-    "description": "Listed on the official business calendar. Check organizer details, admission, and schedule changes before attending."
   },
   {
     "title": "Delta Region Solo Event #4 & #5",
@@ -5133,21 +5133,6 @@
     "description": "Listed on the official business calendar. Check organizer details, admission, and schedule changes before attending."
   },
   {
-    "title": "Car Show: Corvairs NW Orphans & Discontinued",
-    "date": "2027-06-06",
-    "end_date": "2027-06-06",
-    "city": "Tacoma",
-    "state": "WA",
-    "venue": "Griot's Garage",
-    "category": "Car Show",
-    "time": "10:00 a.m. - 2:00 p.m.",
-    "source": "Griot's Garage",
-    "source_id": "49c4c0b925248a2b6646e8d2",
-    "url": "https://www.griotsgarage.com/events/",
-    "verified_at": "2026-12-08",
-    "description": "Listed on the official business calendar. Check organizer details, admission, and schedule changes before attending."
-  },
-  {
     "title": "Delta Region Solo Event #6",
     "date": "2027-06-06",
     "end_date": "2027-06-06",
@@ -5274,21 +5259,6 @@
     "source_id": "62880",
     "verified_at": "2026-12-08",
     "description": "Listed on the official SCCA calendar. Check the original listing for registration, schedule, and eligibility."
-  },
-  {
-    "title": "South Sound 442 Concours Lawn Show",
-    "date": "2027-06-20",
-    "end_date": "2027-06-20",
-    "city": "Tacoma",
-    "state": "WA",
-    "venue": "Griot's Garage",
-    "category": "Car Show",
-    "time": "10:00 a.m. - 2:00 p.m.",
-    "source": "Griot's Garage",
-    "source_id": "a74c1deb9c10b4f19088fffa",
-    "url": "https://www.griotsgarage.com/events/",
-    "verified_at": "2026-12-08",
-    "description": "Listed on the official business calendar. Check organizer details, admission, and schedule changes before attending."
   },
   {
     "title": "Central Florida Region SCCA Test Day, Regional Road Race, Enduro",
@@ -6217,6 +6187,21 @@
     "source_id": "62676",
     "verified_at": "2026-12-08",
     "description": "Listed on the official SCCA calendar. Check the original listing for registration, schedule, and eligibility."
+  },
+  {
+    "title": "8th Annual Cars and Coffee PJ Drive by Mission for Miles",
+    "date": "2027-10-16",
+    "end_date": "2027-10-16",
+    "city": "Tacoma",
+    "state": "WA",
+    "venue": "Griot's Garage",
+    "category": "Cars & Coffee",
+    "time": "10:00 a.m. - 1:00 p.m.",
+    "source": "Griot's Garage",
+    "source_id": "968e76914562df808c7d0f0b",
+    "url": "https://www.griotsgarage.com/events/",
+    "verified_at": "2026-12-08",
+    "description": "Listed on the official business calendar. Check organizer details, admission, and schedule changes before attending."
   },
   {
     "title": "Finger Lakes Region 2027 Fun One Regional Road Race",
