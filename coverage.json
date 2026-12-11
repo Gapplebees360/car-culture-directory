@@ -1,12 +1,12 @@
 {
   "checked_at": "2026-12-11",
-  "imported": 398,
-  "states_with_events": 30,
+  "imported": 404,
+  "states_with_events": 31,
   "coverage": {
     "AK": 0,
     "AL": 7,
     "AR": 0,
-    "AZ": 88,
+    "AZ": 91,
     "CA": 30,
     "CO": 12,
     "CT": 4,
@@ -28,7 +28,7 @@
     "MN": 9,
     "MO": 1,
     "MS": 0,
-    "MT": 0,
+    "MT": 1,
     "NC": 1,
     "ND": 0,
     "NE": 6,
@@ -45,7 +45,7 @@
     "SC": 2,
     "SD": 0,
     "TN": 0,
-    "TX": 18,
+    "TX": 20,
     "UT": 0,
     "VA": 3,
     "VT": 0,
@@ -57,7 +57,7 @@
   "sources": {
     "Events With Cars": 205,
     "Griot's Garage": 31,
-    "SCCA": 153,
+    "SCCA": 159,
     "FCP Euro": 1,
     "Facebook": 2,
     "Speedway Motors Nebraska": 6
