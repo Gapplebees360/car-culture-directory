@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11",
+  "checked_at": "2026-12-12",
   "service_cost_usd": 0,
   "sources": [
     {
@@ -9,6 +9,10 @@
       "skipped": [
         {
           "title": "Sapphire Suns Winter Car Care School Tech Session & Club Meeting",
+          "reason": "Club meeting/technical session; public attendance not established"
+        },
+        {
+          "title": "TECH SESSION: NWR Ferrari Club of America",
           "reason": "Club meeting/technical session; public attendance not established"
         },
         {
