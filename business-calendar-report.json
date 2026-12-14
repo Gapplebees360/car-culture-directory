@@ -31,9 +31,9 @@
     },
     {
       "source": "FCP Euro",
-      "status": "success",
-      "accepted": 1,
-      "skipped": []
+      "status": "failed",
+      "error": "Empty or unexpectedly reduced calendar; prior data retained",
+      "prior_data_retained": true
     },
     {
       "source": "Speedway Motors Nebraska",
