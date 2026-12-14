@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-13",
-  "imported": 390,
+  "checked_at": "2026-12-14",
+  "imported": 394,
   "states_with_events": 31,
   "coverage": {
     "AK": 0,
@@ -11,7 +11,7 @@
     "CO": 12,
     "CT": 4,
     "DE": 0,
-    "FL": 100,
+    "FL": 104,
     "GA": 6,
     "HI": 0,
     "IA": 0,
@@ -55,7 +55,7 @@
     "WY": 0
   },
   "sources": {
-    "SCCA": 154,
+    "SCCA": 158,
     "Events With Cars": 197,
     "FCP Euro": 1,
     "Facebook": 2,
