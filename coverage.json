@@ -1,17 +1,17 @@
 {
   "checked_at": "2026-12-18",
-  "imported": 398,
+  "imported": 395,
   "states_with_events": 32,
   "coverage": {
     "AK": 0,
     "AL": 6,
     "AR": 0,
-    "AZ": 87,
-    "CA": 27,
+    "AZ": 86,
+    "CA": 26,
     "CO": 12,
     "CT": 4,
     "DE": 0,
-    "FL": 103,
+    "FL": 102,
     "GA": 6,
     "HI": 7,
     "IA": 0,
@@ -55,10 +55,10 @@
     "WY": 0
   },
   "sources": {
-    "Facebook": 2,
-    "SCCA": 165,
-    "Events With Cars": 193,
+    "Events With Cars": 192,
+    "SCCA": 164,
     "Griot's Garage": 32,
+    "Facebook": 1,
     "Speedway Motors Nebraska": 6
   },
   "facebook_report": "facebook-report.json",
@@ -69,6 +69,6 @@
   "business_watch_report": "business-watch-report.json",
   "cars_and_coffee_occurrences": 121,
   "distinct_cars_and_coffee_series": 29,
-  "with_source_artwork": 188,
+  "with_source_artwork": 187,
   "note": "Searches target all 50 states; listings require an explicit source date and US location. Empty states indicate no accepted listings, not proof that no events exist."
 }
